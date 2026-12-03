@@ -56,19 +56,31 @@ document.querySelectorAll('.review-card, .property-card, .value-card, .service-i
 // Rental analysis form
 const analysisForm = document.getElementById('analysisForm');
 if (analysisForm) {
-  analysisForm.addEventListener('submit', (e) => {
+  analysisForm.addEventListener('submit', async (e) => {
     e.preventDefault();
     const formData = new FormData(analysisForm);
-    const data = Object.fromEntries(formData);
-    
-    // Simulate form submission
+
     analysisForm.style.opacity = '0.5';
     analysisForm.style.pointerEvents = 'none';
-    
-    setTimeout(() => {
-      analysisForm.style.display = 'none';
-      document.getElementById('analysisSuccess').style.display = 'block';
-    }, 1000);
+
+    try {
+      const response = await fetch('https://formspree.io/f/mqejjwer', {
+        method: 'POST',
+        body: formData,
+        headers: { 'Accept': 'application/json' }
+      });
+
+      if (response.ok) {
+        analysisForm.style.display = 'none';
+        document.getElementById('analysisSuccess').style.display = 'block';
+      } else {
+        throw new Error('Submit failed');
+      }
+    } catch (err) {
+      analysisForm.style.opacity = '1';
+      analysisForm.style.pointerEvents = 'auto';
+      alert('Sorry, something went wrong. Please try again or email operations@twinshorestays.com.');
+    }
   });
 }
 
