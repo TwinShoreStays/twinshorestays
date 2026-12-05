@@ -150,7 +150,7 @@ nav.scrolled { box-shadow: 0 4px 30px rgba(0,0,0,0.08); }
 .hero-bg {
   position: absolute;
   inset: 0;
-  background-image: url('https://images.squarespace-cdn.com/content/v1/6728fbd169d48d7cd61db6e0/02eef154-2c8e-40a3-a4c5-7482ceb9ef81/welcome-bg.jpeg');
+  background-image: url('../images/sq/welcome-bg-a460fc.jpeg');
   background-size: cover;
   background-position: center;
   transform: scale(1.05);
@@ -515,7 +515,7 @@ footer {
 
 /* ── MANAGEMENT PAGE ── */
 .management-hero {
-  background: url('https://images.squarespace-cdn.com/content/v1/6728fbd169d48d7cd61db6e0/fd375020-b091-49e6-83a7-62abb700e4d8/Home_TSS-4.jpg') center/cover;
+  background: url('../images/sq/Home_TSS-4-769dd5.jpg') center/cover;
   position: relative;
 }
 .management-hero::after {
