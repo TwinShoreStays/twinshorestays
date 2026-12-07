@@ -9,6 +9,12 @@
   gtag('js', new Date());
   gtag('config', 'G-M3Y6SNBBSL');
 </script>
+<script>
+  document.addEventListener('click', function(e){
+    var a = e.target.closest && e.target.closest('a[href*="hospitable.rentals"]');
+    if (a && typeof gtag === 'function') { gtag('event', 'booking_click', {link_url: a.href, page_location: location.href}); }
+  });
+</script>
 <meta name="google-site-verification" content="HD1LAZ7bYl8YlhMlPTHLSv7hAPC-CvjIv-AuzZxl0BA" />
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />

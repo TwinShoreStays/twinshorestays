@@ -9,6 +9,12 @@
   gtag('js', new Date());
   gtag('config', 'G-M3Y6SNBBSL');
 </script>
+<script>
+  document.addEventListener('click', function(e){
+    var a = e.target.closest && e.target.closest('a[href*="hospitable.rentals"]');
+    if (a && typeof gtag === 'function') { gtag('event', 'booking_click', {link_url: a.href, page_location: location.href}); }
+  });
+</script>
 <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Book Your Stay — Twin Shore Stays</title>
@@ -78,7 +84,7 @@
             <span class="spec"><span class="spec-icon">🛏</span> 3 bedrooms</span>
             <span class="spec"><span class="spec-icon">🚿</span> 2 baths</span>
           </div>
-          <a href="https://twinshorestays.hospitable.rentals/property/lovely-coastal-boho-getaway-close-to-lax-sofi"
+          <a href="https://twinshorestays.hospitable.rentals/property/lovely-coastal-boho-getaway-close-to-lax-sofi?utm_source=twinshorestays.com&utm_medium=referral&utm_campaign=website"
              target="_blank" rel="noopener" class="btn btn-primary" style="width:100%;text-align:center;display:block">Book Now</a>
         </div>
       </div>
@@ -99,7 +105,7 @@
             <span class="spec"><span class="spec-icon">🛏</span> 3 bedrooms</span>
             <span class="spec"><span class="spec-icon">🚿</span> 3 baths</span>
           </div>
-          <a href="https://twinshorestays.hospitable.rentals/property/mission-beach-charming-3-story-cape-cod-home"
+          <a href="https://twinshorestays.hospitable.rentals/property/mission-beach-charming-3-story-cape-cod-home?utm_source=twinshorestays.com&utm_medium=referral&utm_campaign=website"
              target="_blank" rel="noopener" class="btn btn-primary" style="width:100%;text-align:center;display:block">Book Now</a>
         </div>
       </div>
@@ -120,7 +126,7 @@
             <span class="spec"><span class="spec-icon">🛏</span> 1 bedroom</span>
             <span class="spec"><span class="spec-icon">🚿</span> 1 bath</span>
           </div>
-          <a href="https://twinshorestays.hospitable.rentals/property/king-bd-ac-pool-pickle-ball-ground-flr-kam-ii"
+          <a href="https://twinshorestays.hospitable.rentals/property/king-bd-ac-pool-pickle-ball-ground-flr-kam-ii?utm_source=twinshorestays.com&utm_medium=referral&utm_campaign=website"
              target="_blank" rel="noopener" class="btn btn-primary" style="width:100%;text-align:center;display:block">Book Now</a>
         </div>
       </div>
